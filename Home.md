@@ -1,1 +1,1 @@
-* Theme Gallery
+* [Theme Gallery](https://github.com/phracker/irssi-themes/wiki/Theme-Gallery)
